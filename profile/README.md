@@ -21,7 +21,11 @@ We are building focused tools for developers and teams working with production s
 
 ## Open source
 
-We publish libraries and experiments that solve specific engineering problems. Explore the repositories here for current projects and releases.
+We publish libraries and experiments that solve specific engineering problems. Explore our latest public repositories and releases:
+
+<!-- AUTO-ORG-REPOS:START -->
+- _No public repositories to show yet._
+<!-- AUTO-ORG-REPOS:END -->
 
 ## Work with us
 
