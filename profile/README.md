@@ -27,8 +27,8 @@ We publish libraries and experiments that solve specific engineering problems. E
 
 For engineering engagements, integrations, or audit inquiries:
 
-**Email:** `CONTACT_EMAIL`
+**Email:** [rizky.dev28@gmail.com](mailto:rizky.dev28@gmail.com)
 
 ---
 
-Softmedia Labs is the commercial studio of [@rizkymiff](https://github.com/rizkymiff).
+Powered by [@rizkymiff](https://github.com/rizkymiff).
