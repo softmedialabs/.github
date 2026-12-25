@@ -24,6 +24,7 @@ We are building focused tools for developers and teams working with production s
 We publish libraries and experiments that solve specific engineering problems. Explore our latest public repositories and releases:
 
 <!-- AUTO-ORG-REPOS:START -->
+- **[sakuhr](https://github.com/softmedialabs/sakuhr)** [![stars](https://img.shields.io/github/stars/softmedialabs/sakuhr?style=flat&color=0D1117)](https://github.com/softmedialabs/sakuhr) — `PHP`
 - **[Laravel-Route-Annotation](https://github.com/softmedialabs/Laravel-Route-Annotation)** [![stars](https://img.shields.io/github/stars/softmedialabs/Laravel-Route-Annotation?style=flat&color=0D1117)](https://github.com/softmedialabs/Laravel-Route-Annotation) — `PHP`
 <!-- AUTO-ORG-REPOS:END -->
 
